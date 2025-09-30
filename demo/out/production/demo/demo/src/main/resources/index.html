@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Press Seva Portal - Dashboard</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div id="app-container">
+    <header class="navbar navbar-dark bg-primary shadow">
+        <a class="navbar-brand" href="#">
+            <img src="assets/images/prgi-logo.png" height="30" class="d-inline-block align-top" alt="">
+            Press Seva Portal
+        </a>
+        <div class="navbar-nav ml-auto">
+            <span class="text-white">Welcome, User</span>
+        </div>
+    </header>
+
+    <div id="content-wrapper" class="d-flex">
+        <nav id="sidebar" class="bg-light border-right">
+            <ul class="nav flex-column p-3">
+                <li class="nav-item active"><a class="nav-link" href="#">Dashboard</a></li>
+                <li class="nav-item">
+                    <a class="nav-link dropdown-toggle" href="#reg-menu" data-toggle="collapse">Registration</a>
+                    <div class="collapse" id="reg-menu">
+                        <a class="nav-link ml-3" href="#">New Registration</a>
+                        <a class="nav-link ml-3" href="#">Ownership Transfer</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" id="status-link">Application Status</a>
+                </li>
+            </ul>
+        </nav>
+
+        <main id="main-content" class="p-4 flex-grow-1">
+            <h2>Application Dashboard</h2>
+            <div class="card shadow-sm">
+                <div class="card-header">Your Pending Applications</div>
+                <div class="card-body" id="application-list">
+                    Loading application data...
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
